@@ -1,0 +1,8 @@
+# Python environment & cache
+venv/
+env/
+__pycache__/
+*.pyc
+
+# Local scraping output
+bu_facts.json
